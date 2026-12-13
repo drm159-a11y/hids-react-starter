@@ -1,0 +1,30 @@
+#Raw JSON response
+
+{
+  "resourceType": "Patient",
+  "id": "MOCK-P001",
+  "meta": {
+    "versionId": "2",
+    "lastUpdated": "2026-12-03T04:23:03.023-05:00",
+    "source": "#xE2JuN7IMSdIP1kv"
+  },
+  "text": {
+    "status": "generated",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Aarti Demo (DM1000)</div>"
+  },
+  "identifier": [ {
+    "system": "urn:clinicmate:office-id",
+    "value": "DM1000"
+  } ],
+  "name": [ {
+    "text": "Aarti Demo",
+    "family": "Demo",
+    "given": [ "Aarti" ]
+  } ],
+  "telecom": [ {
+    "system": "phone",
+    "value": "9000000001",
+    "use": "mobile"
+  } ],
+  "gender": "female"
+}
